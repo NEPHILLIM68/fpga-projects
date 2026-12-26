@@ -1,0 +1,19 @@
+# Vivado / Vitis output
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.gen/
+*.ip_user_files/
+.Xil/
+_ide/
+build/
+*.jou
+*.log
+*.str
+*.dcp
+*.bit
+*.xsa
+*.elf
+*.vcd
+*.o
